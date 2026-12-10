@@ -5,20 +5,20 @@
 class Neetokb < Formula
   desc "NeetoKB CLI — manage articles, categories and search from the terminal"
   homepage "https://neetokb.com"
-  version "1.7.2"
+  version "1.7.3"
 
   on_macos do
     if Hardware::CPU.intel?
-      url "https://downloads.neeto.com/cli/NeetoKB/v1.7.2/neeto-kb-cli_1.7.2_darwin_amd64.tar.gz"
-      sha256 "04d0b56beddcda984017a1dee5e726646138554c2459da63e4384d708511b940"
+      url "https://downloads.neeto.com/cli/NeetoKB/v1.7.3/neeto-kb-cli_1.7.3_darwin_amd64.tar.gz"
+      sha256 "53eba70cacd571c1ac3022d863b7df05e139292229afda2bf3a346ff0219fa19"
 
       def install
         bin.install "neetokb"
       end
     end
     if Hardware::CPU.arm?
-      url "https://downloads.neeto.com/cli/NeetoKB/v1.7.2/neeto-kb-cli_1.7.2_darwin_arm64.tar.gz"
-      sha256 "c7510ca8db2309ff6f772ee25d1c2520874f87e52a3bbf5f475294b003ae8eb3"
+      url "https://downloads.neeto.com/cli/NeetoKB/v1.7.3/neeto-kb-cli_1.7.3_darwin_arm64.tar.gz"
+      sha256 "a74a572ef7d1bb9707f801b264fd49220bddb6d110fe1789a4fdabfd9a53d3d4"
 
       def install
         bin.install "neetokb"
@@ -29,8 +29,8 @@ class Neetokb < Formula
   on_linux do
     if Hardware::CPU.intel?
       if Hardware::CPU.is_64_bit?
-        url "https://downloads.neeto.com/cli/NeetoKB/v1.7.2/neeto-kb-cli_1.7.2_linux_amd64.tar.gz"
-        sha256 "2da9b5b7ada2faadcc715aed6223467626777cdd51345166de4992e665129b94"
+        url "https://downloads.neeto.com/cli/NeetoKB/v1.7.3/neeto-kb-cli_1.7.3_linux_amd64.tar.gz"
+        sha256 "bad31efb5896a38111236a499aed451798432822e5eb6d9b80866b37008e0341"
 
         def install
           bin.install "neetokb"
@@ -39,8 +39,8 @@ class Neetokb < Formula
     end
     if Hardware::CPU.arm?
       if Hardware::CPU.is_64_bit?
-        url "https://downloads.neeto.com/cli/NeetoKB/v1.7.2/neeto-kb-cli_1.7.2_linux_arm64.tar.gz"
-        sha256 "0ecd9edb49204e40b363591bf3fe538b2b216f44f7bf225edddfccd155b277b5"
+        url "https://downloads.neeto.com/cli/NeetoKB/v1.7.3/neeto-kb-cli_1.7.3_linux_arm64.tar.gz"
+        sha256 "bafbd6d3817a10394f7fc35edf0ede9674f96d357f733a964d542cfc135e0f43"
 
         def install
           bin.install "neetokb"
