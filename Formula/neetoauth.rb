@@ -5,20 +5,20 @@
 class Neetoauth < Formula
   desc "NeetoAuth CLI — manage team members and product access from the terminal"
   homepage "https://neetoauth.com"
-  version "1.3.7"
+  version "1.3.8"
 
   on_macos do
     if Hardware::CPU.intel?
-      url "https://downloads.neeto.com/cli/NeetoAuth/v1.3.7/neeto-auth-cli_1.3.7_darwin_amd64.tar.gz"
-      sha256 "6b6b9fba5b8a84aefe169573a630177d77843d649a10c6e0517b6b5b1cd4a645"
+      url "https://downloads.neeto.com/cli/NeetoAuth/v1.3.8/neeto-auth-cli_1.3.8_darwin_amd64.tar.gz"
+      sha256 "4dc644f0a8dc03f5091024b44f7e861cb8d25342063ea6f16a26c0ea57f46644"
 
       def install
         bin.install "neetoauth"
       end
     end
     if Hardware::CPU.arm?
-      url "https://downloads.neeto.com/cli/NeetoAuth/v1.3.7/neeto-auth-cli_1.3.7_darwin_arm64.tar.gz"
-      sha256 "e1f569ea7fddd7d31361da9e7ff9ae7bb114baea35c40bc458006814be7b0bee"
+      url "https://downloads.neeto.com/cli/NeetoAuth/v1.3.8/neeto-auth-cli_1.3.8_darwin_arm64.tar.gz"
+      sha256 "474348b866cc3bb702cb02d511e7e56a60282e887b129bbc9779cdf8d93fd8bc"
 
       def install
         bin.install "neetoauth"
@@ -29,8 +29,8 @@ class Neetoauth < Formula
   on_linux do
     if Hardware::CPU.intel?
       if Hardware::CPU.is_64_bit?
-        url "https://downloads.neeto.com/cli/NeetoAuth/v1.3.7/neeto-auth-cli_1.3.7_linux_amd64.tar.gz"
-        sha256 "9dcb6452bd41278a7963dc0176495580e93cf1bf8f088592b178908d800b2820"
+        url "https://downloads.neeto.com/cli/NeetoAuth/v1.3.8/neeto-auth-cli_1.3.8_linux_amd64.tar.gz"
+        sha256 "1de4ab406966160d95d69444f71cc9e432cf5b40efe0650f64a18248d43bc5f5"
 
         def install
           bin.install "neetoauth"
@@ -39,8 +39,8 @@ class Neetoauth < Formula
     end
     if Hardware::CPU.arm?
       if Hardware::CPU.is_64_bit?
-        url "https://downloads.neeto.com/cli/NeetoAuth/v1.3.7/neeto-auth-cli_1.3.7_linux_arm64.tar.gz"
-        sha256 "429afdec7f3609b110c91d3ed40adb9300cc9a5fcd1fe9e0c13e26d94355ac36"
+        url "https://downloads.neeto.com/cli/NeetoAuth/v1.3.8/neeto-auth-cli_1.3.8_linux_arm64.tar.gz"
+        sha256 "b60c66bb6c16ab6ad022c7fc6301ab5109c03cef3371f73b2333df281c1a507b"
 
         def install
           bin.install "neetoauth"
