@@ -5,20 +5,20 @@
 class Neetoplaydash < Formula
   desc "NeetoPlaydash CLI — inspect Playwright runs, tests and traces from the terminal"
   homepage "https://neetoplaydash.com"
-  version "3.4.4"
+  version "3.4.5"
 
   on_macos do
     if Hardware::CPU.intel?
-      url "https://downloads.neeto.com/cli/NeetoPlaydash/v3.4.4/neeto-playdash-cli_3.4.4_darwin_amd64.tar.gz"
-      sha256 "868b16b78e8f98aaa8d993c124ec76dc886824b392a1f295d6a7870062f11173"
+      url "https://downloads.neeto.com/cli/NeetoPlaydash/v3.4.5/neeto-playdash-cli_3.4.5_darwin_amd64.tar.gz"
+      sha256 "21270f78c80acf45b291ed7003d0b20b2bcdf1553180453a7f80cde311dccfd2"
 
       def install
         bin.install "neetoplaydash"
       end
     end
     if Hardware::CPU.arm?
-      url "https://downloads.neeto.com/cli/NeetoPlaydash/v3.4.4/neeto-playdash-cli_3.4.4_darwin_arm64.tar.gz"
-      sha256 "a1aa2ae82759a387a950dec525bf5bfa95609ee639a4f22eefffe810de806a0c"
+      url "https://downloads.neeto.com/cli/NeetoPlaydash/v3.4.5/neeto-playdash-cli_3.4.5_darwin_arm64.tar.gz"
+      sha256 "d27eca9c5092bdd30285f3916de88fa05fc1c14b72930308433d7c3f758ef4e0"
 
       def install
         bin.install "neetoplaydash"
@@ -29,8 +29,8 @@ class Neetoplaydash < Formula
   on_linux do
     if Hardware::CPU.intel?
       if Hardware::CPU.is_64_bit?
-        url "https://downloads.neeto.com/cli/NeetoPlaydash/v3.4.4/neeto-playdash-cli_3.4.4_linux_amd64.tar.gz"
-        sha256 "8315628d3f533ca82ef4b6a70177b4d636a99e75f14bf1d8b45dde1fd0dd1b02"
+        url "https://downloads.neeto.com/cli/NeetoPlaydash/v3.4.5/neeto-playdash-cli_3.4.5_linux_amd64.tar.gz"
+        sha256 "8eedc4bb46ac0a528671591693a9f44c9a6636b325a062450950afb654ca6653"
 
         def install
           bin.install "neetoplaydash"
@@ -39,8 +39,8 @@ class Neetoplaydash < Formula
     end
     if Hardware::CPU.arm?
       if Hardware::CPU.is_64_bit?
-        url "https://downloads.neeto.com/cli/NeetoPlaydash/v3.4.4/neeto-playdash-cli_3.4.4_linux_arm64.tar.gz"
-        sha256 "da8f90138664ccec0bd139b998c70be401ae2f4fc06d8c8d4b334994c19cc204"
+        url "https://downloads.neeto.com/cli/NeetoPlaydash/v3.4.5/neeto-playdash-cli_3.4.5_linux_arm64.tar.gz"
+        sha256 "d291c12e13d4652f26465ed86ea8d6d896cf142603f1224818be16eaf48fca57"
 
         def install
           bin.install "neetoplaydash"
