@@ -5,20 +5,20 @@
 class Neetocal < Formula
   desc "NeetoCal CLI — manage meetings, bookings and availabilities from the terminal"
   homepage "https://neetocal.com"
-  version "1.8.0"
+  version "1.8.1"
 
   on_macos do
     if Hardware::CPU.intel?
-      url "https://downloads.neeto.com/cli/NeetoCal/v1.8.0/neeto-cal-cli_1.8.0_darwin_amd64.tar.gz"
-      sha256 "080b58b501ddc3c24f43e1d6f67319d0b0fb13a82343bd5d4c1bf3573648c775"
+      url "https://downloads.neeto.com/cli/NeetoCal/v1.8.1/neeto-cal-cli_1.8.1_darwin_amd64.tar.gz"
+      sha256 "9819057246246fc5aefb05f86375e4db93933cf497d065524f405b0a1d3f717a"
 
       def install
         bin.install "neetocal"
       end
     end
     if Hardware::CPU.arm?
-      url "https://downloads.neeto.com/cli/NeetoCal/v1.8.0/neeto-cal-cli_1.8.0_darwin_arm64.tar.gz"
-      sha256 "3489fd630f17a8f7c96095db7c9c2e42829543c92a50bd8817f03f9e6ff491f8"
+      url "https://downloads.neeto.com/cli/NeetoCal/v1.8.1/neeto-cal-cli_1.8.1_darwin_arm64.tar.gz"
+      sha256 "4d5c7f4d75d65147a0245f5451d6de7819ef5688efe7d83f2a51d17354ade2d7"
 
       def install
         bin.install "neetocal"
@@ -29,8 +29,8 @@ class Neetocal < Formula
   on_linux do
     if Hardware::CPU.intel?
       if Hardware::CPU.is_64_bit?
-        url "https://downloads.neeto.com/cli/NeetoCal/v1.8.0/neeto-cal-cli_1.8.0_linux_amd64.tar.gz"
-        sha256 "728998fde22b574b81214bece708835382eb56e3c21b3dad27c91e7df764172c"
+        url "https://downloads.neeto.com/cli/NeetoCal/v1.8.1/neeto-cal-cli_1.8.1_linux_amd64.tar.gz"
+        sha256 "519c0d91414f7a293e7b411fcdee66ab1fab0f3d4ae0229bb647761d30ca66b6"
 
         def install
           bin.install "neetocal"
@@ -39,8 +39,8 @@ class Neetocal < Formula
     end
     if Hardware::CPU.arm?
       if Hardware::CPU.is_64_bit?
-        url "https://downloads.neeto.com/cli/NeetoCal/v1.8.0/neeto-cal-cli_1.8.0_linux_arm64.tar.gz"
-        sha256 "1d00e08a87848dede5eedceecd57f0c306f0bf618d82892bad601419aaab674a"
+        url "https://downloads.neeto.com/cli/NeetoCal/v1.8.1/neeto-cal-cli_1.8.1_linux_arm64.tar.gz"
+        sha256 "1d4234db4e443916b57d32edeb7b84493384fa612517abbd8abd86b9ebaa7191"
 
         def install
           bin.install "neetocal"
