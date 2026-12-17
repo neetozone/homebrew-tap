@@ -5,20 +5,20 @@
 class Neetoform < Formula
   desc "NeetoForm CLI — manage forms and submissions from the terminal"
   homepage "https://neetoform.com"
-  version "1.7.3"
+  version "1.7.4"
 
   on_macos do
     if Hardware::CPU.intel?
-      url "https://downloads.neeto.com/cli/NeetoForm/v1.7.3/neeto-form-cli_1.7.3_darwin_amd64.tar.gz"
-      sha256 "72bf6f4045e1a9b35867c136a44234a3f871515aea4c844ac97666e688ea4e2c"
+      url "https://downloads.neeto.com/cli/NeetoForm/v1.7.4/neeto-form-cli_1.7.4_darwin_amd64.tar.gz"
+      sha256 "0f3c140958e238cf8d9b8656de0f38c1fe07775eba19ad9c9e87567c2f626e92"
 
       def install
         bin.install "neetoform"
       end
     end
     if Hardware::CPU.arm?
-      url "https://downloads.neeto.com/cli/NeetoForm/v1.7.3/neeto-form-cli_1.7.3_darwin_arm64.tar.gz"
-      sha256 "ab82d851ef075d9f4536596ca6d4b6c40ed9710c0f1750d38283f2b4241c08b6"
+      url "https://downloads.neeto.com/cli/NeetoForm/v1.7.4/neeto-form-cli_1.7.4_darwin_arm64.tar.gz"
+      sha256 "ae301f87ea41b363641ddc6b85b282258dd7bbb509e5cf11cf19a20df2ecbddc"
 
       def install
         bin.install "neetoform"
@@ -29,8 +29,8 @@ class Neetoform < Formula
   on_linux do
     if Hardware::CPU.intel?
       if Hardware::CPU.is_64_bit?
-        url "https://downloads.neeto.com/cli/NeetoForm/v1.7.3/neeto-form-cli_1.7.3_linux_amd64.tar.gz"
-        sha256 "8ac08030f108b3688e6bb87f5db2369c67e7a9340d87abe64e6be7aa1b7130d0"
+        url "https://downloads.neeto.com/cli/NeetoForm/v1.7.4/neeto-form-cli_1.7.4_linux_amd64.tar.gz"
+        sha256 "ae735398894708449b26c7e2c62b6ead20ee41687c70a6b9196c8fb2e90a6c5e"
 
         def install
           bin.install "neetoform"
@@ -39,8 +39,8 @@ class Neetoform < Formula
     end
     if Hardware::CPU.arm?
       if Hardware::CPU.is_64_bit?
-        url "https://downloads.neeto.com/cli/NeetoForm/v1.7.3/neeto-form-cli_1.7.3_linux_arm64.tar.gz"
-        sha256 "7c1845e638cfc9824d834f382306878bf5eb95901c991ba5b2bebd1399051bb5"
+        url "https://downloads.neeto.com/cli/NeetoForm/v1.7.4/neeto-form-cli_1.7.4_linux_arm64.tar.gz"
+        sha256 "e13144d741032b82fba181f2f25dca59c2dd6418074fdc98be9493c8daf316ed"
 
         def install
           bin.install "neetoform"
