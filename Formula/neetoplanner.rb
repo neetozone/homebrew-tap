@@ -5,20 +5,20 @@
 class Neetoplanner < Formula
   desc "NeetoPlanner CLI — manage projects, sections and tasks from the terminal"
   homepage "https://neetoplanner.com"
-  version "0.5.0"
+  version "0.6.0"
 
   on_macos do
     if Hardware::CPU.intel?
-      url "https://downloads.neeto.com/cli/NeetoPlanner/v0.5.0/neeto-planner-cli_0.5.0_darwin_amd64.tar.gz"
-      sha256 "8f4f6b4367bbb0775e09617c230877aac3433d92fc152761b08f537a58ee137a"
+      url "https://downloads.neeto.com/cli/NeetoPlanner/v0.6.0/neeto-planner-cli_0.6.0_darwin_amd64.tar.gz"
+      sha256 "3fc56818b955c64f4bc33edb06dcdb21dd1b5e2cec9dfc6acf1c0810829c3e86"
 
       def install
         bin.install "neetoplanner"
       end
     end
     if Hardware::CPU.arm?
-      url "https://downloads.neeto.com/cli/NeetoPlanner/v0.5.0/neeto-planner-cli_0.5.0_darwin_arm64.tar.gz"
-      sha256 "d91776f013e92119cd2240d5078668a8b8ffe3c1b7e1433ff58382e72d0e7bc2"
+      url "https://downloads.neeto.com/cli/NeetoPlanner/v0.6.0/neeto-planner-cli_0.6.0_darwin_arm64.tar.gz"
+      sha256 "4544647c5923df76aa507ec6f79c7559e751ad9df7141243b1764acd0c53ffa2"
 
       def install
         bin.install "neetoplanner"
@@ -29,8 +29,8 @@ class Neetoplanner < Formula
   on_linux do
     if Hardware::CPU.intel?
       if Hardware::CPU.is_64_bit?
-        url "https://downloads.neeto.com/cli/NeetoPlanner/v0.5.0/neeto-planner-cli_0.5.0_linux_amd64.tar.gz"
-        sha256 "1d3ca4d75a7858f35a0ff1fdb41a45e0205f645601c9981f69bb939bca31837c"
+        url "https://downloads.neeto.com/cli/NeetoPlanner/v0.6.0/neeto-planner-cli_0.6.0_linux_amd64.tar.gz"
+        sha256 "0d14b5d546fb8ab9890a9653093694176239605a263e2e0fea8a260b48d1cb0e"
 
         def install
           bin.install "neetoplanner"
@@ -39,8 +39,8 @@ class Neetoplanner < Formula
     end
     if Hardware::CPU.arm?
       if Hardware::CPU.is_64_bit?
-        url "https://downloads.neeto.com/cli/NeetoPlanner/v0.5.0/neeto-planner-cli_0.5.0_linux_arm64.tar.gz"
-        sha256 "4bc172292da0dbdfb925690426c7446df59ff4958cd94cd6f2a92df99893384e"
+        url "https://downloads.neeto.com/cli/NeetoPlanner/v0.6.0/neeto-planner-cli_0.6.0_linux_arm64.tar.gz"
+        sha256 "ff6d0c46640e00131b4f3b801fc926d49e397fee5ce188a4e10604f43ae5764e"
 
         def install
           bin.install "neetoplanner"
