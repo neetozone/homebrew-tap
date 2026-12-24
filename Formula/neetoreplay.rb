@@ -5,20 +5,20 @@
 class Neetoreplay < Formula
   desc "NeetoReplay CLI"
   homepage "https://neetoreplay.com"
-  version "1.0.7"
+  version "1.0.8"
 
   on_macos do
     if Hardware::CPU.intel?
-      url "https://downloads.neeto.com/cli/NeetoReplay/v1.0.7/neeto-replay-cli_1.0.7_darwin_amd64.tar.gz"
-      sha256 "679f532e06d018951ee1679b16eab1f74ed3e4b06a588d7ca917e134f448c961"
+      url "https://downloads.neeto.com/cli/NeetoReplay/v1.0.8/neeto-replay-cli_1.0.8_darwin_amd64.tar.gz"
+      sha256 "d64634b1d8e3b315ca10756cbc97f36c08a3bce895c8f35367d7a7763f618a17"
 
       def install
         bin.install "neetoreplay"
       end
     end
     if Hardware::CPU.arm?
-      url "https://downloads.neeto.com/cli/NeetoReplay/v1.0.7/neeto-replay-cli_1.0.7_darwin_arm64.tar.gz"
-      sha256 "6b0d7a36b5eca0d2ea23ccd45ec72a84465fde2079bb6f8aceb1ba748aa87fe1"
+      url "https://downloads.neeto.com/cli/NeetoReplay/v1.0.8/neeto-replay-cli_1.0.8_darwin_arm64.tar.gz"
+      sha256 "e0e40b2619b358bba7e7603a50ecdf0352cc1ef062693213567e18bb29cf070b"
 
       def install
         bin.install "neetoreplay"
@@ -29,8 +29,8 @@ class Neetoreplay < Formula
   on_linux do
     if Hardware::CPU.intel?
       if Hardware::CPU.is_64_bit?
-        url "https://downloads.neeto.com/cli/NeetoReplay/v1.0.7/neeto-replay-cli_1.0.7_linux_amd64.tar.gz"
-        sha256 "444db45fde5e4d6afd150822991e755207fb37efe6aeaa47c8588d9e27ddc132"
+        url "https://downloads.neeto.com/cli/NeetoReplay/v1.0.8/neeto-replay-cli_1.0.8_linux_amd64.tar.gz"
+        sha256 "e724f1157f316923324ca42df12e176458bcc70fec06d526261d339b5e7227c1"
 
         def install
           bin.install "neetoreplay"
@@ -39,8 +39,8 @@ class Neetoreplay < Formula
     end
     if Hardware::CPU.arm?
       if Hardware::CPU.is_64_bit?
-        url "https://downloads.neeto.com/cli/NeetoReplay/v1.0.7/neeto-replay-cli_1.0.7_linux_arm64.tar.gz"
-        sha256 "d2f558061d539c4b6d1c970b91623810ef12424152d7603138cf0e469f57b7a1"
+        url "https://downloads.neeto.com/cli/NeetoReplay/v1.0.8/neeto-replay-cli_1.0.8_linux_arm64.tar.gz"
+        sha256 "b4173724d1ea51dba0f945abb3ac5f569ced66156787cc9f5a5ae20ae10ac7f1"
 
         def install
           bin.install "neetoreplay"
