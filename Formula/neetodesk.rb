@@ -5,20 +5,20 @@
 class Neetodesk < Formula
   desc "NeetoDesk CLI — manage tickets, customers and reports from the terminal"
   homepage "https://neetodesk.com"
-  version "1.8.3"
+  version "1.9.0"
 
   on_macos do
     if Hardware::CPU.intel?
-      url "https://downloads.neeto.com/cli/NeetoDesk/v1.8.3/neeto-desk-cli_1.8.3_darwin_amd64.tar.gz"
-      sha256 "b0ddb0b1932c4d75078ac668b9326518d59cbfe3e3b7333a13c429a1c6e3cc64"
+      url "https://downloads.neeto.com/cli/NeetoDesk/v1.9.0/neeto-desk-cli_1.9.0_darwin_amd64.tar.gz"
+      sha256 "dea747f0de04a137041731fb324e51c430b8f77550578abe66a77045dee77be6"
 
       def install
         bin.install "neetodesk"
       end
     end
     if Hardware::CPU.arm?
-      url "https://downloads.neeto.com/cli/NeetoDesk/v1.8.3/neeto-desk-cli_1.8.3_darwin_arm64.tar.gz"
-      sha256 "1a3e5abdfd9b2ede31dfb45913945fc78668c7eb4f9b19ff3509250b7361d3c3"
+      url "https://downloads.neeto.com/cli/NeetoDesk/v1.9.0/neeto-desk-cli_1.9.0_darwin_arm64.tar.gz"
+      sha256 "a8ba05099ce9c5ecb407bd3fa09cd27475756677aeae6b7ed7da44a0b6abc51e"
 
       def install
         bin.install "neetodesk"
@@ -29,8 +29,8 @@ class Neetodesk < Formula
   on_linux do
     if Hardware::CPU.intel?
       if Hardware::CPU.is_64_bit?
-        url "https://downloads.neeto.com/cli/NeetoDesk/v1.8.3/neeto-desk-cli_1.8.3_linux_amd64.tar.gz"
-        sha256 "2a1b67dcee8f5c4855566311aec1027634c253e4c2e0b14ac8158e122ab8b7bf"
+        url "https://downloads.neeto.com/cli/NeetoDesk/v1.9.0/neeto-desk-cli_1.9.0_linux_amd64.tar.gz"
+        sha256 "9eec921dbd4cf5d349f6686089057f368bdcaed8713738d8023acf7850528c7c"
 
         def install
           bin.install "neetodesk"
@@ -39,8 +39,8 @@ class Neetodesk < Formula
     end
     if Hardware::CPU.arm?
       if Hardware::CPU.is_64_bit?
-        url "https://downloads.neeto.com/cli/NeetoDesk/v1.8.3/neeto-desk-cli_1.8.3_linux_arm64.tar.gz"
-        sha256 "fd49ce98158d93b42da34ed9bd2eb342919ef0d93f7d5cd3994b18f613e769fd"
+        url "https://downloads.neeto.com/cli/NeetoDesk/v1.9.0/neeto-desk-cli_1.9.0_linux_arm64.tar.gz"
+        sha256 "8ef07bd03b5ed4ce4d58bfb0aa4a7df4a27cecfb3ba9cb508ad9890a4df8ad6a"
 
         def install
           bin.install "neetodesk"
