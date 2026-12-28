@@ -5,20 +5,20 @@
 class Neetorecord < Formula
   desc "NeetoRecord CLI — manage recordings, folders and tags from the terminal"
   homepage "https://neetorecord.com"
-  version "1.8.0"
+  version "1.8.1"
 
   on_macos do
     if Hardware::CPU.intel?
-      url "https://downloads.neeto.com/cli/NeetoRecord/v1.8.0/neeto-record-cli_1.8.0_darwin_amd64.tar.gz"
-      sha256 "e3acdc471126430bca64c52e87afe27d1a5643b8cb44a66447fc4be85fbe3818"
+      url "https://downloads.neeto.com/cli/NeetoRecord/v1.8.1/neeto-record-cli_1.8.1_darwin_amd64.tar.gz"
+      sha256 "435e9b9b1318ef84cbf4c228779dce86623f02f8a9167b84845de47f38d3717c"
 
       def install
         bin.install "neetorecord"
       end
     end
     if Hardware::CPU.arm?
-      url "https://downloads.neeto.com/cli/NeetoRecord/v1.8.0/neeto-record-cli_1.8.0_darwin_arm64.tar.gz"
-      sha256 "b8334b80a317f906ba38eb54a1cb91c23ef4d6e888366eb6ddc30fbafc1e0d97"
+      url "https://downloads.neeto.com/cli/NeetoRecord/v1.8.1/neeto-record-cli_1.8.1_darwin_arm64.tar.gz"
+      sha256 "e4823312700e69b6261fb6e5eb354289521c1f906beb93c644927d47d527d248"
 
       def install
         bin.install "neetorecord"
@@ -29,8 +29,8 @@ class Neetorecord < Formula
   on_linux do
     if Hardware::CPU.intel?
       if Hardware::CPU.is_64_bit?
-        url "https://downloads.neeto.com/cli/NeetoRecord/v1.8.0/neeto-record-cli_1.8.0_linux_amd64.tar.gz"
-        sha256 "7ebb81515880ef3a8f62e39fc4cd7c24788a87db3dd7f0f4540baacc425ad40d"
+        url "https://downloads.neeto.com/cli/NeetoRecord/v1.8.1/neeto-record-cli_1.8.1_linux_amd64.tar.gz"
+        sha256 "3c75baa8d9338c7a53fef09f05478a6f68ae752e7cae291f47e32776e5fddf87"
 
         def install
           bin.install "neetorecord"
@@ -39,8 +39,8 @@ class Neetorecord < Formula
     end
     if Hardware::CPU.arm?
       if Hardware::CPU.is_64_bit?
-        url "https://downloads.neeto.com/cli/NeetoRecord/v1.8.0/neeto-record-cli_1.8.0_linux_arm64.tar.gz"
-        sha256 "eb77806c53489039ae62241c71779ce4e6cd66b47cf55b056bd4083b57e0451d"
+        url "https://downloads.neeto.com/cli/NeetoRecord/v1.8.1/neeto-record-cli_1.8.1_linux_arm64.tar.gz"
+        sha256 "b96e90781cda965aa68f37c99f83b56c7ad3d130ac4cd750fe681fe583b6024a"
 
         def install
           bin.install "neetorecord"
