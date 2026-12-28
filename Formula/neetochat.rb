@@ -5,20 +5,20 @@
 class Neetochat < Formula
   desc "NeetoChat CLI"
   homepage "https://neetochat.com"
-  version "1.1.0"
+  version "1.3.0"
 
   on_macos do
     if Hardware::CPU.intel?
-      url "https://downloads.neeto.com/cli/NeetoChat/v1.1.0/neeto-chat-cli_1.1.0_darwin_amd64.tar.gz"
-      sha256 "0aa1063ffaedc5947d96cd44bb7bd282f7b80bac99686f0ad08774d7835ccce3"
+      url "https://downloads.neeto.com/cli/NeetoChat/v1.3.0/neeto-chat-cli_1.3.0_darwin_amd64.tar.gz"
+      sha256 "db29b515bb18b0dc7cacc6348570e62936af75edd859c005a034f5c775f540b9"
 
       def install
         bin.install "neetochat"
       end
     end
     if Hardware::CPU.arm?
-      url "https://downloads.neeto.com/cli/NeetoChat/v1.1.0/neeto-chat-cli_1.1.0_darwin_arm64.tar.gz"
-      sha256 "aa8a96f09d6e4c2f3e053fa8d6cc2cafd8f5dfd93c6b87f630cddd0459042a08"
+      url "https://downloads.neeto.com/cli/NeetoChat/v1.3.0/neeto-chat-cli_1.3.0_darwin_arm64.tar.gz"
+      sha256 "88c5a954a37ea34c9b2b615a0b1439bbfcd78ca6f913f76150403cb016403610"
 
       def install
         bin.install "neetochat"
@@ -29,8 +29,8 @@ class Neetochat < Formula
   on_linux do
     if Hardware::CPU.intel?
       if Hardware::CPU.is_64_bit?
-        url "https://downloads.neeto.com/cli/NeetoChat/v1.1.0/neeto-chat-cli_1.1.0_linux_amd64.tar.gz"
-        sha256 "d46c79bc8fd6d8cb680e5af2d5207cb9567615ab14d91025b88cd9b4017619fa"
+        url "https://downloads.neeto.com/cli/NeetoChat/v1.3.0/neeto-chat-cli_1.3.0_linux_amd64.tar.gz"
+        sha256 "e2da57b7b24c076042133dce6e5dc69e32fb67f753dd267edc9e1c19d5fcd10b"
 
         def install
           bin.install "neetochat"
@@ -39,8 +39,8 @@ class Neetochat < Formula
     end
     if Hardware::CPU.arm?
       if Hardware::CPU.is_64_bit?
-        url "https://downloads.neeto.com/cli/NeetoChat/v1.1.0/neeto-chat-cli_1.1.0_linux_arm64.tar.gz"
-        sha256 "cf8d84bceef3e2914733940e526296ca56ca69b2b57bdb9cdb384ca56343c079"
+        url "https://downloads.neeto.com/cli/NeetoChat/v1.3.0/neeto-chat-cli_1.3.0_linux_arm64.tar.gz"
+        sha256 "da129c0a05b68daa5aaf5e4dd7d2bd31e71d954faded8a6e5ec30c49a4283a7c"
 
         def install
           bin.install "neetochat"
