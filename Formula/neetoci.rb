@@ -5,20 +5,20 @@
 class Neetoci < Formula
   desc "NeetoCI CLI — manage projects, CI jobs and environment variables from the terminal"
   homepage "https://neetoci.com"
-  version "1.2.7"
+  version "1.2.8"
 
   on_macos do
     if Hardware::CPU.intel?
-      url "https://downloads.neeto.com/cli/NeetoCI/v1.2.7/neeto-ci-cli_1.2.7_darwin_amd64.tar.gz"
-      sha256 "39fb830a6cffa2b611538d43baac07a3da2be985907c7b25a4b096670f035a40"
+      url "https://downloads.neeto.com/cli/NeetoCI/v1.2.8/neeto-ci-cli_1.2.8_darwin_amd64.tar.gz"
+      sha256 "89d3c8439131366e100d489b4eef589cc40190b6492202af951958660f88cab7"
 
       def install
         bin.install "neetoci"
       end
     end
     if Hardware::CPU.arm?
-      url "https://downloads.neeto.com/cli/NeetoCI/v1.2.7/neeto-ci-cli_1.2.7_darwin_arm64.tar.gz"
-      sha256 "c2a8adb0a4970b89031ec942a20a5b990cbb90075592f178a9064c712ffd29ef"
+      url "https://downloads.neeto.com/cli/NeetoCI/v1.2.8/neeto-ci-cli_1.2.8_darwin_arm64.tar.gz"
+      sha256 "a0f5abd13cb8f65c966b5f0deb5c1b40f3b796a1b74f6acf5623c78760658c2d"
 
       def install
         bin.install "neetoci"
@@ -29,8 +29,8 @@ class Neetoci < Formula
   on_linux do
     if Hardware::CPU.intel?
       if Hardware::CPU.is_64_bit?
-        url "https://downloads.neeto.com/cli/NeetoCI/v1.2.7/neeto-ci-cli_1.2.7_linux_amd64.tar.gz"
-        sha256 "41daab73e106ece25e6f47f122e17e380d6728e018c520f1813ba316c59855ed"
+        url "https://downloads.neeto.com/cli/NeetoCI/v1.2.8/neeto-ci-cli_1.2.8_linux_amd64.tar.gz"
+        sha256 "c311ea784c24388614d298a8d8963c2395d270cf628d64281dfdae900af4a7a0"
 
         def install
           bin.install "neetoci"
@@ -39,8 +39,8 @@ class Neetoci < Formula
     end
     if Hardware::CPU.arm?
       if Hardware::CPU.is_64_bit?
-        url "https://downloads.neeto.com/cli/NeetoCI/v1.2.7/neeto-ci-cli_1.2.7_linux_arm64.tar.gz"
-        sha256 "38ef5afa62627d821ecb04e28e2599bf5b76ac05f53366579aa07fc6189c10c3"
+        url "https://downloads.neeto.com/cli/NeetoCI/v1.2.8/neeto-ci-cli_1.2.8_linux_arm64.tar.gz"
+        sha256 "05fa322298b75b487b389baa4114b9032a702096f48b873e4c4a5eb3ae3e41a3"
 
         def install
           bin.install "neetoci"
