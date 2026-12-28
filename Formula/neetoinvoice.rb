@@ -5,20 +5,20 @@
 class Neetoinvoice < Formula
   desc "NeetoInvoice CLI — manage clients, invoices, projects and time entries from the terminal"
   homepage "https://neetoinvoice.com"
-  version "1.4.3"
+  version "1.6.0"
 
   on_macos do
     if Hardware::CPU.intel?
-      url "https://downloads.neeto.com/cli/NeetoInvoice/v1.4.3/neeto-invoice-cli_1.4.3_darwin_amd64.tar.gz"
-      sha256 "081efe5469d0f9ab1dd07061004365a836e368c4407fe45617213dfdaf801783"
+      url "https://downloads.neeto.com/cli/NeetoInvoice/v1.6.0/neeto-invoice-cli_1.6.0_darwin_amd64.tar.gz"
+      sha256 "058c2e618077636565f9252238b3a56579a50aea6cffb1f360ee77922662effb"
 
       def install
         bin.install "neetoinvoice"
       end
     end
     if Hardware::CPU.arm?
-      url "https://downloads.neeto.com/cli/NeetoInvoice/v1.4.3/neeto-invoice-cli_1.4.3_darwin_arm64.tar.gz"
-      sha256 "4cd47670313755fd96d5e4b411c751f38a374d59f44f0395b9eaecf42e7f9341"
+      url "https://downloads.neeto.com/cli/NeetoInvoice/v1.6.0/neeto-invoice-cli_1.6.0_darwin_arm64.tar.gz"
+      sha256 "9b381c0f9d1b70d98da4a1334936dd1a5afaa50189a28587991d05654d3afbbe"
 
       def install
         bin.install "neetoinvoice"
@@ -29,8 +29,8 @@ class Neetoinvoice < Formula
   on_linux do
     if Hardware::CPU.intel?
       if Hardware::CPU.is_64_bit?
-        url "https://downloads.neeto.com/cli/NeetoInvoice/v1.4.3/neeto-invoice-cli_1.4.3_linux_amd64.tar.gz"
-        sha256 "0d07b6a35c1e9f98f63337ec74b1259d62455af76a092a32aa35afdbd6270128"
+        url "https://downloads.neeto.com/cli/NeetoInvoice/v1.6.0/neeto-invoice-cli_1.6.0_linux_amd64.tar.gz"
+        sha256 "b3e9b4f9b1dd33c41276c30967e533ac69d013a3fa86f3c55cdfe265964ed7a0"
 
         def install
           bin.install "neetoinvoice"
@@ -39,8 +39,8 @@ class Neetoinvoice < Formula
     end
     if Hardware::CPU.arm?
       if Hardware::CPU.is_64_bit?
-        url "https://downloads.neeto.com/cli/NeetoInvoice/v1.4.3/neeto-invoice-cli_1.4.3_linux_arm64.tar.gz"
-        sha256 "0f20bd207995c5a373240baff7a3c320cee9e5c3db8aaf35924db467c3674861"
+        url "https://downloads.neeto.com/cli/NeetoInvoice/v1.6.0/neeto-invoice-cli_1.6.0_linux_arm64.tar.gz"
+        sha256 "4de91a93f37f4f22c4167dba9df0f97fafebe15d2a10facd41ae8244b0f888e2"
 
         def install
           bin.install "neetoinvoice"
