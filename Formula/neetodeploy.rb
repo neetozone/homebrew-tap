@@ -5,20 +5,20 @@
 class Neetodeploy < Formula
   desc "NeetoDeploy CLI — manage apps, dynos, addons and deployments from the terminal"
   homepage "https://neetodeploy.com"
-  version "3.6.14"
+  version "3.6.15"
 
   on_macos do
     if Hardware::CPU.intel?
-      url "https://downloads.neeto.com/cli/NeetoDeploy/v3.6.14/neeto-deploy-cli-go_3.6.14_darwin_amd64.tar.gz"
-      sha256 "36043b90b7128cd2828fc445770ea897938663d8b4b46ff494fb8e45f8b712b1"
+      url "https://downloads.neeto.com/cli/NeetoDeploy/v3.6.15/neeto-deploy-cli-go_3.6.15_darwin_amd64.tar.gz"
+      sha256 "9de07527a4a3834b7b36d71dee3faeb002c1bd9c764f9ce3df57a85faa31ed82"
 
       def install
         bin.install "neetodeploy"
       end
     end
     if Hardware::CPU.arm?
-      url "https://downloads.neeto.com/cli/NeetoDeploy/v3.6.14/neeto-deploy-cli-go_3.6.14_darwin_arm64.tar.gz"
-      sha256 "a4518295022ab68a155c625cb3376475128fd9c86377883c2fa67e785382a72c"
+      url "https://downloads.neeto.com/cli/NeetoDeploy/v3.6.15/neeto-deploy-cli-go_3.6.15_darwin_arm64.tar.gz"
+      sha256 "b0415aa62d7e5934dc0302c897b62c2bdad7ee0e943dea10eb91ba56e6fc4dbf"
 
       def install
         bin.install "neetodeploy"
@@ -29,8 +29,8 @@ class Neetodeploy < Formula
   on_linux do
     if Hardware::CPU.intel?
       if Hardware::CPU.is_64_bit?
-        url "https://downloads.neeto.com/cli/NeetoDeploy/v3.6.14/neeto-deploy-cli-go_3.6.14_linux_amd64.tar.gz"
-        sha256 "d2e66667c40bb4e5305f715c3c0985cfb562f68c74e1401456328be767bab2f7"
+        url "https://downloads.neeto.com/cli/NeetoDeploy/v3.6.15/neeto-deploy-cli-go_3.6.15_linux_amd64.tar.gz"
+        sha256 "6e52c1a2558b127c3c19c454ab1ce90d726ee5cf8dd775a58623abe083fe72df"
 
         def install
           bin.install "neetodeploy"
@@ -39,8 +39,8 @@ class Neetodeploy < Formula
     end
     if Hardware::CPU.arm?
       if Hardware::CPU.is_64_bit?
-        url "https://downloads.neeto.com/cli/NeetoDeploy/v3.6.14/neeto-deploy-cli-go_3.6.14_linux_arm64.tar.gz"
-        sha256 "8d5fa86917e6f4c4b9f420fbaf9b87f32da5f95ab284f40ef087b0413ccddc9e"
+        url "https://downloads.neeto.com/cli/NeetoDeploy/v3.6.15/neeto-deploy-cli-go_3.6.15_linux_arm64.tar.gz"
+        sha256 "d54a9ceb6c96c1ce0324d17b8ee94b4e41117212fed1fad9f374c31fb6f96695"
 
         def install
           bin.install "neetodeploy"
