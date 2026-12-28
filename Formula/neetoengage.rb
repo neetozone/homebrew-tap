@@ -5,20 +5,20 @@
 class Neetoengage < Formula
   desc "NeetoEngage CLI"
   homepage "https://neetoengage.com"
-  version "1.1.4"
+  version "1.1.6"
 
   on_macos do
     if Hardware::CPU.intel?
-      url "https://downloads.neeto.com/cli/NeetoEngage/v1.1.4/neeto-engage-cli_1.1.4_darwin_amd64.tar.gz"
-      sha256 "1947ab84e74d1091564176228ab4f5ee9eaf9e2eee0262d96681ccc6c2eb4c78"
+      url "https://downloads.neeto.com/cli/NeetoEngage/v1.1.6/neeto-engage-cli_1.1.6_darwin_amd64.tar.gz"
+      sha256 "01df189538e4b4174b34738a1811de6ff2543279a1c0c4e566273bcd110c591c"
 
       def install
         bin.install "neetoengage"
       end
     end
     if Hardware::CPU.arm?
-      url "https://downloads.neeto.com/cli/NeetoEngage/v1.1.4/neeto-engage-cli_1.1.4_darwin_arm64.tar.gz"
-      sha256 "86f8c4a6d15ccf604b6ba9afa0f4fcc5617d2ef3644478f87f570275b65fc6ae"
+      url "https://downloads.neeto.com/cli/NeetoEngage/v1.1.6/neeto-engage-cli_1.1.6_darwin_arm64.tar.gz"
+      sha256 "d768476e11673db60589df978c19f827560a347a8291264b2125c8d11c48b643"
 
       def install
         bin.install "neetoengage"
@@ -29,8 +29,8 @@ class Neetoengage < Formula
   on_linux do
     if Hardware::CPU.intel?
       if Hardware::CPU.is_64_bit?
-        url "https://downloads.neeto.com/cli/NeetoEngage/v1.1.4/neeto-engage-cli_1.1.4_linux_amd64.tar.gz"
-        sha256 "e7175650ea5c6657b5eaf02146bcadcfcb233647340fa5968900c5ccc2c17e5d"
+        url "https://downloads.neeto.com/cli/NeetoEngage/v1.1.6/neeto-engage-cli_1.1.6_linux_amd64.tar.gz"
+        sha256 "3bf985ee4dfd124d06606fe46406d63575a428a58ddbac13e404784d7d68562f"
 
         def install
           bin.install "neetoengage"
@@ -39,8 +39,8 @@ class Neetoengage < Formula
     end
     if Hardware::CPU.arm?
       if Hardware::CPU.is_64_bit?
-        url "https://downloads.neeto.com/cli/NeetoEngage/v1.1.4/neeto-engage-cli_1.1.4_linux_arm64.tar.gz"
-        sha256 "d72e7b63f06767f8598b25af151e2fc76e89884ef997d1f67664adcbbb504db1"
+        url "https://downloads.neeto.com/cli/NeetoEngage/v1.1.6/neeto-engage-cli_1.1.6_linux_arm64.tar.gz"
+        sha256 "9f1d4e5a48f83945f5581ae401cb18a9699babb697ae04d3b537765f8a8e9ec0"
 
         def install
           bin.install "neetoengage"
