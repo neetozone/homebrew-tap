@@ -5,20 +5,20 @@
 class Neetosocial < Formula
   desc "NeetoSocial CLI"
   homepage "https://neetosocial.com"
-  version "0.4.0"
+  version "0.4.2"
 
   on_macos do
     if Hardware::CPU.intel?
-      url "https://neeto-downloads.s3.amazonaws.com/cli/NeetoSocial/v0.4.0/neeto-social-cli_0.4.0_darwin_amd64.tar.gz"
-      sha256 "0769e6db3584ca244cb30a8deb2fbf2fc40cdb914d4c7575b70bb30c59443759"
+      url "https://neeto-downloads.s3.amazonaws.com/cli/NeetoSocial/v0.4.2/neeto-social-cli_0.4.2_darwin_amd64.tar.gz"
+      sha256 "1ee3ab9e2e2eb2e0729020524f56746af27fdbc4090c5c7e05e93c8fbeda1406"
 
       def install
         bin.install "neetosocial"
       end
     end
     if Hardware::CPU.arm?
-      url "https://neeto-downloads.s3.amazonaws.com/cli/NeetoSocial/v0.4.0/neeto-social-cli_0.4.0_darwin_arm64.tar.gz"
-      sha256 "169f83f815b05a4ba759149e26be4a86c794606a0c87cd6a30f75ffa84cb809e"
+      url "https://neeto-downloads.s3.amazonaws.com/cli/NeetoSocial/v0.4.2/neeto-social-cli_0.4.2_darwin_arm64.tar.gz"
+      sha256 "2caf1d25f64735c5e87606cafc0fba5e0f5c3d14510585bcd6a2f1d54c440f8f"
 
       def install
         bin.install "neetosocial"
@@ -29,8 +29,8 @@ class Neetosocial < Formula
   on_linux do
     if Hardware::CPU.intel?
       if Hardware::CPU.is_64_bit?
-        url "https://neeto-downloads.s3.amazonaws.com/cli/NeetoSocial/v0.4.0/neeto-social-cli_0.4.0_linux_amd64.tar.gz"
-        sha256 "2fadfb05898e3e4b682b20717b0ea015704347d43cd40836850fd877a1c573ef"
+        url "https://neeto-downloads.s3.amazonaws.com/cli/NeetoSocial/v0.4.2/neeto-social-cli_0.4.2_linux_amd64.tar.gz"
+        sha256 "e10e32c1a14d425950ee4f9a6f0fb8fd7dbcaf1f762bfad2b42f2bb52c249a86"
 
         def install
           bin.install "neetosocial"
@@ -39,8 +39,8 @@ class Neetosocial < Formula
     end
     if Hardware::CPU.arm?
       if Hardware::CPU.is_64_bit?
-        url "https://neeto-downloads.s3.amazonaws.com/cli/NeetoSocial/v0.4.0/neeto-social-cli_0.4.0_linux_arm64.tar.gz"
-        sha256 "62138cd21472d79487b382204a4e47fb0677a2fbfe5defdadf19ccd49238d07b"
+        url "https://neeto-downloads.s3.amazonaws.com/cli/NeetoSocial/v0.4.2/neeto-social-cli_0.4.2_linux_arm64.tar.gz"
+        sha256 "84fa371c8ea1fbd6362a7203316b881b9e45fead2591199fe82cd40032fd9a3b"
 
         def install
           bin.install "neetosocial"
